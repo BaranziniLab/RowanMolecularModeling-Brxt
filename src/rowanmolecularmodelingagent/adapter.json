@@ -1,0 +1,80 @@
+{
+  "kit_spec": 1,
+  "service": "rowan",
+  "service_title": "Rowan",
+  "kind": "adapter",
+  "log_level_env": "ROWAN_LOG_LEVEL",
+  "instructions": "RowanMolecularModelingAgent reaches the Rowan API (api.rowansci.com) with the person's ROWAN_API_KEY, which the extension attaches to that host only. rowan_get reads workflows, folders, proteins and the account (GET /workflow lists workflows with page and size; POST /workflow/batch_retrieve and /workflow/batch_status read several by uuid). rowan_write submits or stops workflows and creates folders; every write spends or changes something in the person's account, so Biorouter asks first.",
+  "targets": [
+    {
+      "name": "rowan",
+      "title": "Rowan API",
+      "base_url": "https://api.rowansci.com",
+      "credential": {
+        "env": "ROWAN_API_KEY",
+        "scheme": "header",
+        "header_name": "X-API-Key"
+      },
+      "get_routes": [
+        "/workflow",
+        "/workflow/*",
+        "/calculation/*/stjames",
+        "/calculation/*/molecules",
+        "/protein",
+        "/protein/*",
+        "/project",
+        "/project/*",
+        "/folder",
+        "/folder/*",
+        "/folder/*/folder_tree",
+        "/user/me",
+        "/user/me/default_project",
+        "/orbitals/*/compressed_json"
+      ],
+      "read_post_routes": [
+        "/workflow/batch_status",
+        "/workflow/batch_retrieve",
+        "/workflow/dispatch_information"
+      ],
+      "write_routes": [
+        {
+          "method": "POST",
+          "path": "/workflow"
+        },
+        {
+          "method": "POST",
+          "path": "/workflow/submit_group"
+        },
+        {
+          "method": "POST",
+          "path": "/workflow/*/stop"
+        },
+        {
+          "method": "POST",
+          "path": "/workflow/*/submit_draft"
+        },
+        {
+          "method": "POST",
+          "path": "/folder"
+        },
+        {
+          "method": "POST",
+          "path": "/protein"
+        },
+        {
+          "method": "POST",
+          "path": "/convert/pdb_id_to_protein"
+        }
+      ],
+      "max_response_bytes": 10000000,
+      "timeout_s": 60,
+      "documentation": "https://docs.rowansci.com",
+      "examples": [
+        "/workflow",
+        "/user/me"
+      ]
+    }
+  ],
+  "id": "rowanmolecularmodelingagent",
+  "display_name": "RowanMolecularModelingAgent"
+}

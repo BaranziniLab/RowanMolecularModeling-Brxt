@@ -1,9 +1,5 @@
-"""Command-line entry point for RowanMolecularModelingAgent."""
+"""Command line entry point for RowanMolecularModelingAgent (the manifest's entry_point)."""
 
-from __future__ import annotations
+from rowanmolecularmodelingagent.server import main
 
-from .server import main as server_main
-
-
-def main() -> None:
-    server_main()
+__all__ = ["main"]

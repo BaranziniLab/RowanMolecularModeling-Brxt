@@ -1,25 +1,18 @@
 {
   "name": "rowanmolecularmodelingagent",
   "display_name": "RowanMolecularModelingAgent",
-  "description": "MCP adapter for Rowan-style cloud molecular modeling: conformers, pKa, docking, analogue docking, cofolding, and medicinal chemistry calculation provenance.",
-  "version": "0.1.0",
+  "description": "Read and submit Rowan cloud molecular modelling workflows (pKa, conformers, docking, cofolding and more). Your Rowan key goes only to api.rowansci.com, and Biorouter asks before every submission.",
+  "version": "0.2.0",
   "entry_point": "rowanmolecularmodelingagent",
   "repository": "https://github.com/BaranziniLab/RowanMolecularModelingAgent",
   "license": "Apache-2.0",
-  "tools_count": 6,
+  "tools_count": 3,
   "env_vars": [
-    {
-      "key": "ROWAN_API_BASE_URL",
-      "required": false,
-      "auto_propagate": true,
-      "description": "Override base URL for a Rowan-compatible API",
-      "secret": false
-    },
     {
       "key": "ROWAN_API_KEY",
       "required": false,
       "auto_propagate": false,
-      "description": "Optional Rowan API key",
+      "description": "Rowan API key, sent only to api.rowansci.com in the X-API-Key header",
       "secret": true
     },
     {
@@ -34,7 +27,7 @@
   "skills": [
     {
       "name": "rowan-molecular-modeling",
-      "description": "Use RowanMolecularModelingAgent for Rowan-style cloud molecular modeling workflows workflows with guarded API access."
+      "description": "How to call RowanMolecularModelingAgent's tools to read and submit Rowan molecular modelling workflows."
     }
   ]
 }
