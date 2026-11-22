@@ -4,7 +4,7 @@
   "service_title": "Rowan",
   "kind": "adapter",
   "log_level_env": "ROWAN_LOG_LEVEL",
-  "instructions": "RowanMolecularModelingAgent reaches the Rowan API (api.rowansci.com) with the person's ROWAN_API_KEY, which the extension attaches to that host only. rowan_get reads workflows, folders, proteins and the account (GET /workflow lists workflows with page and size; POST /workflow/batch_retrieve and /workflow/batch_status read several by uuid). rowan_write submits or stops workflows and creates folders; every write spends or changes something in the person's account, so Biorouter asks first.",
+  "instructions": "RowanMolecularModelingAgent runs Rowan workflows through rowan-python. rowan_workflow_types lists what can be submitted (no network). rowan_submit_workflow submits one workflow for one SMILES and spends the person's Rowan credits, so Biorouter asks first; set max_credits. Poll rowan_workflow_status, then read rowan_workflow_results once completed. rowan_get and rowan_write reach the same API route by route. The key is attached by the extension and goes only to api.rowansci.com.",
   "targets": [
     {
       "name": "rowan",
@@ -73,6 +73,12 @@
         "/workflow",
         "/user/me"
       ]
+    }
+  ],
+  "extra_secrets": [
+    {
+      "env": "ROWAN_API_KEY",
+      "used_by": "rowan_submit_workflow, rowan_workflow_status and rowan_workflow_results, through rowan-python, to https://api.rowansci.com only"
     }
   ],
   "id": "rowanmolecularmodelingagent",

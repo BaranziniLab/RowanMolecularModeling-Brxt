@@ -5,3 +5,9 @@ Licensed under the Apache License, Version 2.0.
 
 Built with the Biorouter BRXT adapter kit 1.0.1 (Apache-2.0), whose
 files are vendored under src/rowanmolecularmodelingagent/_kit/ and tests/kit_testing/.
+
+Third-party software installed with this extension (not bundled; uv installs it from PyPI):
+- rowan-python 3.3.4, MIT, Copyright (c) Rowan Scientific Corporation. https://github.com/rowansci/rowan-python
+- stjames, MIT, Rowan Scientific (installed by rowan-python).
+- RDKit 2026.9.2 (2025.9.3 on Intel Macs), BSD-3-Clause, Copyright (c) 2006-2015
+  Rational Discovery LLC, Greg Landrum, and Julie Penzotti and others.
