@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "rowanmolecularmodelingagent"
-version = "0.3.0"
+version = "0.3.1"
 description = "Submit Rowan cloud molecular modelling workflows (pKa, conformers, descriptors, solubility, docking and more) for a molecule, poll their status and read their results, on rowan-python. Your Rowan key goes only to api.rowansci.com, and Biorouter asks before every submission."
 readme = "README.md"
 license = {text = "Apache-2.0"}

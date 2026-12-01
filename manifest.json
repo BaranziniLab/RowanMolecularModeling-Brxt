@@ -1,8 +1,8 @@
 {
   "name": "rowanmolecularmodelingagent",
-  "display_name": "RowanMolecularModelingAgent",
+  "display_name": "Rowan Molecular Modeling",
   "description": "Submit Rowan cloud molecular modelling workflows (pKa, conformers, descriptors, solubility, docking and more) for a molecule, poll their status and read their results, on rowan-python. Your Rowan key goes only to api.rowansci.com, and Biorouter asks before every submission.",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "entry_point": "rowanmolecularmodelingagent",
   "repository": "https://github.com/BaranziniLab/RowanMolecularModelingAgent",
   "license": "Apache-2.0",
@@ -29,5 +29,10 @@
       "name": "rowan-molecular-modeling",
       "description": "How to call RowanMolecularModelingAgent's tools: submit Rowan workflows (pKa, conformers, descriptors, solubility, docking and more), poll their status and read their results."
     }
-  ]
+  ],
+  "credits": {
+    "origin": "in-house",
+    "line": "Made by the Baranzini Lab (Wanjun Gu, UCSF).",
+    "curated_by": "Curated and organized by Wanjun Gu, Baranzini Lab, UCSF."
+  }
 }

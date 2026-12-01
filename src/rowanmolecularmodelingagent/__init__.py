@@ -1,3 +1,3 @@
-"""RowanMolecularModelingAgent, a Biorouter extension built on the BRXT adapter kit."""
+"""Rowan Molecular Modeling, a Biorouter extension built on the BRXT adapter kit."""
 
-__version__ = "0.3.0"
+__version__ = "0.3.1"
