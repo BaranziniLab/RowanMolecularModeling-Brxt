@@ -1,4 +1,4 @@
-"""RowanMolecularModelingAgent MCP server.
+"""Rowan Molecular Modeling MCP server.
 
 The service surface (targets, credentials, routes, instructions and any notice)
 is declared in adapter.json. The HTTP rules live in the vendored kit under

@@ -1,0 +1,210 @@
+{
+  "kit_provenance": 1,
+  "copyright": "Copyright 2026 Baranzini Lab, University of California, San Francisco",
+  "source": {
+    "origin": "in-house",
+    "upstreams": [
+      {
+        "kind": "package",
+        "repo": "PrefectHQ/fastmcp",
+        "display": "fastmcp",
+        "url": "https://github.com/PrefectHQ/fastmcp",
+        "path": null,
+        "commit": null,
+        "version": "4.2.4",
+        "licence": "Apache-2.0",
+        "copyright": null,
+        "copyright_note": "licence read at v4.2.4: its Apache-2.0 text names no copyright holder and the repository has no NOTICE file; credit as its README names its maker",
+        "credit": "Prefect",
+        "people": [],
+        "use": [
+          "dependency"
+        ],
+        "what": "Python dependency (fastmcp>=4.0,<5, locked at 4.2.4): the MCP server framework the vendored adapter kit runs on",
+        "files": [],
+        "via": null,
+        "upstream_notice": false,
+        "owner": "external",
+        "taken": null
+      },
+      {
+        "kind": "package",
+        "repo": "encode/httpx",
+        "display": "httpx",
+        "url": "https://github.com/encode/httpx",
+        "path": null,
+        "commit": null,
+        "version": "0.28.1",
+        "licence": "BSD-3-Clause",
+        "copyright": "Copyright © 2019, [Encode OSS Ltd](https://www.encode.io/).",
+        "copyright_note": "licence read at 0.28.1 (LICENSE.md, whose holder name links to https://www.encode.io/)",
+        "credit": "Encode OSS Ltd",
+        "people": [],
+        "use": [
+          "dependency"
+        ],
+        "what": "Python dependency (httpx>=0.28.1,<1, locked at 0.28.1): the HTTP client the vendored adapter kit sends every request with",
+        "files": [],
+        "via": null,
+        "upstream_notice": false,
+        "owner": "external",
+        "taken": null
+      },
+      {
+        "kind": "package",
+        "repo": "pydantic/pydantic",
+        "display": "pydantic",
+        "url": "https://github.com/pydantic/pydantic",
+        "path": null,
+        "commit": null,
+        "version": "2.13.4",
+        "licence": "MIT",
+        "copyright": "Copyright (c) 2017 to present Pydantic Services Inc. and individual contributors.",
+        "copyright_note": "licence read at v2.13.4",
+        "credit": "Pydantic Services Inc. and individual contributors",
+        "people": [],
+        "use": [
+          "dependency"
+        ],
+        "what": "Python dependency (pydantic>=2.11.7,<3, locked at 2.13.4): the vendored adapter kit declares its tool arguments with pydantic fields",
+        "files": [],
+        "via": null,
+        "upstream_notice": false,
+        "owner": "external",
+        "taken": null
+      },
+      {
+        "kind": "package",
+        "repo": "modelcontextprotocol/python-sdk",
+        "display": "MCP Python SDK",
+        "name": "mcp",
+        "url": "https://github.com/modelcontextprotocol/python-sdk",
+        "path": null,
+        "commit": null,
+        "version": "2.3.0",
+        "licence": "MIT",
+        "copyright": "Copyright (c) 2024 Anthropic, PBC",
+        "copyright_note": "licence read at 2.3.0, the wheel's LICENSE (the PyPI package is mcp); its package metadata names Model Context Protocol a Series of LF Projects, LLC. as author",
+        "credit": "Anthropic, PBC",
+        "people": [],
+        "use": [
+          "dependency"
+        ],
+        "what": "Python dependency: the MCP types (mcp.types) the kit's tools return and annotate; FastMCP installs it",
+        "files": [],
+        "via": null,
+        "upstream_notice": false,
+        "owner": "external",
+        "taken": null
+      },
+      {
+        "kind": "package",
+        "repo": "rowansci/rowan-python",
+        "display": "rowan-python",
+        "url": "https://github.com/rowansci/rowan-python",
+        "path": null,
+        "commit": null,
+        "version": "3.3.4",
+        "licence": "MIT",
+        "copyright": "Copyright (c) Rowan Scientific Corporation",
+        "copyright_note": "licence read at v3.3.4 and in the rowan-python 3.3.4 wheel that uv.lock pins",
+        "credit": "Rowan Scientific Corporation",
+        "people": [],
+        "use": [
+          "dependency"
+        ],
+        "what": "Python dependency (rowan-python==3.3.4, locked at 3.3.4): the Rowan client the typed workflow tools submit, poll and read workflows with",
+        "files": [],
+        "via": null,
+        "upstream_notice": false,
+        "owner": "external",
+        "taken": null
+      },
+      {
+        "kind": "package",
+        "repo": "rowansci/stjames-public",
+        "display": "stjames",
+        "url": "https://github.com/rowansci/stjames-public",
+        "path": null,
+        "commit": null,
+        "version": "0.0.302",
+        "licence": "MIT",
+        "copyright": "Copyright (c) Rowan Scientific Corporation",
+        "copyright_note": "licence read in the stjames 0.0.302 wheel that uv.lock pins",
+        "credit": "Rowan Scientific Corporation",
+        "people": [],
+        "use": [
+          "dependency"
+        ],
+        "what": "Python dependency of rowan-python (locked at 0.0.302), whose list of workflow types rowan_workflow_types reads",
+        "files": [],
+        "via": null,
+        "upstream_notice": false,
+        "owner": "external",
+        "taken": null
+      },
+      {
+        "kind": "package",
+        "repo": "rdkit/rdkit",
+        "display": "RDKit",
+        "url": "https://github.com/rdkit/rdkit",
+        "path": null,
+        "commit": null,
+        "version": "2026.09.2",
+        "licence": "BSD-3-Clause",
+        "copyright": "Copyright (c) 2006-2015, Rational Discovery LLC, Greg Landrum, and Julie Penzotti and others",
+        "copyright_note": "credit is the holder its license.txt names; RDKit publishes no shorter form such as 'Greg Landrum and contributors'; licence read at Release_2026_09_2 and Release_2025_09_3, which carry the same text",
+        "credit": "Rational Discovery LLC, Greg Landrum, and Julie Penzotti and others",
+        "people": [],
+        "use": [
+          "dependency"
+        ],
+        "what": "Python dependency (rdkit==2026.9.2, or 2025.9.3 on Intel Macs): rowan_submit_workflow checks the SMILES with it before anything is sent",
+        "files": [],
+        "via": null,
+        "upstream_notice": false,
+        "owner": "external",
+        "taken": null
+      }
+    ],
+    "ideas_from": [
+      {
+        "kind": "skill",
+        "name": "Scientific Agent Skills",
+        "skills": [
+          "rowan"
+        ],
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "cite": "Timothy Kassis, Vinayak Agarwal, Yuhuan He, Darshil Patel and Aubrey M. Brueckner. Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents. arXiv:2609.00065 (2026). doi:10.48550/arXiv.2609.00065",
+        "licence": "MIT",
+        "credit": "K-Dense Inc.",
+        "what": "the choice of service for version 0.1.0 followed K-Dense's skill list one for one (its rowan skill)",
+        "evidence": "2026-11-21 inventory F2: original text; the current code is the lab's adapter kit",
+        "version_read": null,
+        "applies_to": "earlier"
+      }
+    ],
+    "data_and_services": [
+      {
+        "kind": "service",
+        "name": "Rowan API (api.rowansci.com), through rowan-python",
+        "url": "https://api.rowansci.com",
+        "terms": "Used with the person's own Rowan account and API key, under the Terms of Service of Rowan Scientific Corporation (https://labs.rowansci.com/terms-of-service, last updated 2025-09-17, read 2026-11-29)",
+        "credit": "Rowan Scientific Corporation",
+        "cite": null,
+        "how": "read at run time; workflows are submitted, which spends the person's Rowan credits, and other writes are made only after Biorouter asks the person"
+      }
+    ],
+    "references": [],
+    "refused_sources": [],
+    "changes": null,
+    "built_with": "brxt-adapter-kit 1.1.0"
+  },
+  "contributors": [
+    {
+      "name": "Wanjun Gu",
+      "affiliation": "Baranzini Lab, UCSF",
+      "role": "author"
+    }
+  ]
+}
