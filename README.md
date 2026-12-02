@@ -1,13 +1,17 @@
 # Rowan Molecular Modeling
 
+A Biorouter extension for Rowan cloud molecular modeling.
+
 Submit Rowan cloud molecular modelling workflows (pKa, conformers, descriptors, solubility, docking and more) for a molecule, poll their status and read their results, on rowan-python. Your Rowan key goes only to api.rowansci.com, and Biorouter asks before every submission.
 
-Current version: **0.3.1**
+Current version: **0.3.2**
 
 This release adds typed tools on `rowan-python` 3.3.4 (MIT): `rowan_workflow_types`, `rowan_submit_workflow` (marked destructive: it spends credits, so Biorouter asks every time), `rowan_workflow_status` and `rowan_workflow_results`. rowan-python talks to the API itself; the extension pins its base to `https://api.rowansci.com` (a `ROWAN_API_URL` in the environment is ignored), passes the key per call, and redacts it from every error.
 
 This is a Biorouter extension (a `.brxt` bundle) built on the BRXT adapter kit
-1.1.0. Install it from BAAM in Biorouter, or from a file:
+1.1.0. Released bundles are on the
+[releases page of biorouter-rowan-molecular-modeling](https://github.com/BaranziniLab/biorouter-rowan-molecular-modeling/releases).
+Install it from BAAM in Biorouter, or from a file:
 
 ```bash
 biorouter extension install dist/rowanmolecularmodelingagent.brxt
